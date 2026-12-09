@@ -20,7 +20,7 @@ html {
 
 /*COLORES DEL ESTILO PARA MI DESARROLLO*/
 :root {
-  --color-background: #FFF8EF;
+  --color-background: #FFF1DC;
   --color-primary: #F6A6C8;
   --color-secondary: #D93659;
   --color-lilac: #C9B5E7;
@@ -32,8 +32,8 @@ html {
 
 body {
   min-width: 320px;
-  background: #a90e32;
-  color: #060606;
+  background: #f1aabb;
+  color: hsl(320, 95%, 42%);
   font-family: "Gravitas One", serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -274,3 +274,137 @@ button {
 .carousel-dot.active {
   background:rgba(23, 22, 22, 0.2);
 }
+
+/* FOOTER */
+
+.footer-mochimarket {
+  background:#FFF1DC;
+  color: var(--text-dark);
+  padding: 2rem 0 1rem;
+  margin-top: 4rem;
+  font-family: "Indie Flower", 'cursive';
+}
+
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3rem 0 2rem;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(122, 79, 217, 0.1);
+}
+
+
+.footer-logo img {
+  max-width: 180px;
+  filter: drop-shadow(0 0 3px rgba(122, 79, 217, 0.1));
+}
+
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+
+.footer-col h4 {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--violet);
+  margin-bottom: 0.7rem;
+  text-transform: uppercase;
+}
+
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.footer-col li {
+  margin-bottom: 0.3rem;
+}
+
+
+.footer-col a {
+  color: #765477;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+
+.footer-col a:hover {
+  color: var(--orange-light);
+}
+
+
+.footer-social {
+  padding: 1.5rem 0;
+}
+
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+
+.social-icons a {
+  color: var(--violet);
+  border: 1.5px solid var(--violet);
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+
+.social-icons a:hover {
+  border-color: var(--color-lilac);
+  color: var(--color-lilac);
+  background: #765477;
+  transform: scale(1.05);
+}
+
+
+.footer-bottom {
+  border-top: 1px solid rgba(122, 79, 217, 0.1);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.85rem;
+  color:black;
+  background-color: #F6A6C8;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-grid {
+    flex-direction:column;
+    text-align:center;
+    align-items:center;
+  }
+}
+
+
+
+
+  .footer-links {
+    align-items:center;
+    gap:1.5rem;
+  }
+  
+  .footer-col h4 {
+    margin-bottom:0.3rem;
+ 
+  }
