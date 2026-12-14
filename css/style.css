@@ -546,3 +546,131 @@ button {
   }
 
  
+/* =====================================
+   PRODUCTOS MOCHI MARKET
+===================================== */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  padding: 20px 0 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background: #FFF1DC;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(118, 84, 119, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(118, 84, 119, 0.25);
+}
+
+.product-card__img-wrap {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  background: #FDE7EC;
+}
+
+.product-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.product-card__badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #D93659;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.product-card__body {
+  padding: 18px;
+}
+
+.product-card__title {
+  color: #765477;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.product-card__desc {
+  color: #795C70;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  min-height: 65px;
+  margin-bottom: 15px;
+}
+
+.product-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.product-card__price {
+  color: #D93659;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.btn-add-cart {
+  background: #F6A6C8;
+  color: #765477;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 14px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-add-cart:hover {
+  background: #D93659;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 15px 10px 35px;
+  }
+
+  .product-card__img-wrap {
+    height: 160px;
+  }
+
+  .product-card__body {
+    padding: 12px;
+  }
+
+  .product-card__title {
+    font-size: 13px;
+  }
+
+  .product-card__desc {
+    font-size: 11px;
+  }
+
+  .product-card__footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
