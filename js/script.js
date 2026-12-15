@@ -150,7 +150,7 @@ const menumochimarket = [
     nombre: "Chum Churum Peach (Soju de durazno)",
     categoria: "Snack coreano",
     etiqueta: "Bebida coreana",
-    image: "img/Bebida 3 Soju.jpeg",
+    image: "img/bebida 3 Soju.jpeg",
     descripcion: "Bebida coreana sabor durazno, con un toque dulce y afrutado.",
     precio: 120
   },
@@ -178,7 +178,7 @@ const menumochimarket = [
     nombre: "Drinkable Konjac Jelly",
     categoria: "Snack coreano",
     etiqueta: "NUEVO -10%",
-    image: "img/Bebida 7.jpeg",
+    image: "img/bebida 7.jpeg",
     descripcion: "Bebida en baja calorias .",
     precio: 47
   },
