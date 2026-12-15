@@ -159,13 +159,32 @@ const menumochimarket = [
     nombre: "Yopokki Sweet & Spicy (Pasteles de arroz coreanos) y Samyang Buldak Carbonara",
     categoria: "Snack coreano",
     etiqueta: "Buldak Extra",
-    image: "img/snack buldak 1.jpeg",
+    image: "img/snack coreano 10.jpeg",
     descripcion: "Pasteles de arroz suaves y masticables bañados en una salsa dulce y picante, y fideos instantáneos con salsa cremosa de carbonara y un toque picante.",
     precio: 200
   },
-
   {
     id: 7,
+    nombre: "OTOKI RAMEN JIN",
+    categoria: "Snack coreano",
+    etiqueta: "NUEVO -30%",
+    image: "img/Ramen Jin snack.jpeg",
+    descripcion: "Fideos suaves instantáneos con salsa cremosa.",
+    precio: 150
+  },
+
+  {
+    id: 8,
+    nombre: "Drinkable Konjac Jelly",
+    categoria: "Snack coreano",
+    etiqueta: "NUEVO -10%",
+    image: "img/Bebida 7.jpeg",
+    descripcion: "Bebida en baja calorias .",
+    precio: 47
+  },
+
+  {
+    id: 9,
     nombre: "MUJI Chocolate Coated Strawberry (Fresas cubiertas de chocolate)",
     categoria: "Snack japonés",
     image: "img/snack japones 1.jpeg",
@@ -173,8 +192,19 @@ const menumochimarket = [
     descripcion: "Fresas liofilizadas cubiertas de una deliciosa capa de chocolate.",
     precio: 25
   },
+
   {
-    id: 8,
+    id: 10,
+    nombre: "Tohato Caramel Cora",
+    categoria: "Snack japonés",
+    image: "img/snack japonesss.jpeg",
+    etiqueta: "NUEVO -10%",
+    descripcion: "Papas.",
+    precio: 25
+  },
+
+  {
+    id: 11,
     nombre: "Sayuri Nigori Sake",
     categoria: "Snack japonés",
     image: "img/Sayuri bebida.jpeg",
@@ -183,7 +213,7 @@ const menumochimarket = [
     precio: 100
   },
   {
-    id: 9,
+    id: 12,
     nombre: "Masuya Onigiri Senbei (Galletas de arroz)",
     categoria: "Snack japonés",
     image: "img/snack Senbei.jpeg",
@@ -192,16 +222,16 @@ const menumochimarket = [
     precio: 45
   },
   {
-    id: 10,
-    nombre: "Lotte Malang Cow (Malvaviscos de fresa)",
+    id: 13,
+    nombre: "Bibigo Korea Royal Court Dumpling ",
     categoria: "Snack coreano",
-    image: "img/snack 3.jpeg",
+    image: "img/snack 7.jpeg",
     etiqueta: "Dulces Coreanos",
-    descripcion: "Dulces suaves y esponjosos con sabor a fresa y una textura ligera.",
+    descripcion: "Dulces dumplings, esponjosos y ricos",
     precio: 30
   },
   {
-    id: 11,
+    id: 14,
     nombre: "Morinaga Hi-Chew (Caramelos masticables)",
     categoria: "Snack japonés",
     image: "img/snack Hi-Chew japones.jpeg",
@@ -210,7 +240,7 @@ const menumochimarket = [
     precio: 120
   },
   {
-    id: 12,
+    id: 15,
     nombre: "Strawberry Sandwich (Sándwich japonés de fresa)",
     categoria: "Snack japonés",
     image: "img/snack japones 2.jpeg",
@@ -219,7 +249,7 @@ const menumochimarket = [
     precio: 200
   },
   {
-    id: 13,
+    id: 16,
     nombre: "Mochi Market Mug (Taza oficial)",
     categoria: "Merch",
     image: "img/MOCHI MARKET TAZA OFICIAL.jpeg",
@@ -228,7 +258,7 @@ const menumochimarket = [
     precio: 125
   },
   {
-    id: 14,
+    id: 17,
     nombre: "Mochi Market Thermo (Termo oficial)",
     categoria: "Merch",
     image: "img/MOCHI MARKET TERMO OFICIAL.jpeg",
@@ -237,7 +267,7 @@ const menumochimarket = [
     precio: 100
   },
   {
-    id: 15,
+    id: 18,
     nombre: "Mochi Market Tote Bag (Bolsa oficial)",
     categoria: "Merch",
     image: "img/MOCHI MARKET TOTEBAG OFICIAL.jpeg",
@@ -246,7 +276,7 @@ const menumochimarket = [
     precio: 100
   },
   {
-    id: 16,
+    id: 19,
     nombre: "Mochi Market Hoodie (Sudadera oficial)",
     categoria: "Merch",
     image: "img/MOCHI MARKET SUDADERA OFICIAL.jpeg",
