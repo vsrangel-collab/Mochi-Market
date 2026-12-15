@@ -122,7 +122,7 @@ const menumochimarket = [
     id: 2,
     nombre: "Energy Choco Milk (Leche de chocolate coreana)",
     categoria: "Snack coreano",
-    image: "img/Bebida 2.jpeg",
+    image: "img/bebida 2.jpeg",
     etiqueta: "Bebidas coreanas",
     descripcion: "Bebida coreana de leche con chocolate, sabor dulce y textura cremosa.",
     precio: 100
@@ -207,7 +207,7 @@ const menumochimarket = [
     id: 11,
     nombre: "Sayuri Nigori Sake",
     categoria: "Snack japonés",
-    image: "img/Sayuri bebida.jpeg",
+    image: "img/sayuri bebida.jpeg",
     etiqueta: "NUEVO",
     descripcion: "Bebida japonesa de arroz, suave y ligeramente dulce, con textura cremosa.",
     precio: 100
